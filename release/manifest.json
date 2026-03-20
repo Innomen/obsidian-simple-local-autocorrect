@@ -1,0 +1,10 @@
+{
+	"id": "simple-local-autocorrect",
+	"name": "Simple Local Autocorrect",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.3",
+	"description": "Hotkey-triggered spelling correction for selected text using a local tiny LLM. Private - no cloud, no API keys.",
+	"author": "Simple Local Autocorrect",
+	"authorUrl": "https://github.com/obsidian-simple-local-autocorrect",
+	"isDesktopOnly": false
+}

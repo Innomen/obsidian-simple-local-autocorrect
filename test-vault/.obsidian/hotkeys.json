@@ -1,0 +1,11 @@
+{
+  "simple-local-autocorrect:correct-selection": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "C"
+    }
+  ]
+}
